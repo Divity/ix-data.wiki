@@ -136,6 +136,21 @@ Use 7-Zip (free, https://www.7-zip.org).
 
 `size` is still the size of the original file, not of a part.
 
+## Can I list something that is not released yet?
+
+Yes. Leave out `files` and give an `image`. The Workshop shows it with a COMING SOON tag and it cannot be installed. Add `files` in a later pull request when it is ready.
+
+```json
+{
+    "id": "cp_example",
+    "type": "map",
+    "name": "Example",
+    "author": "you",
+    "description": "One or two sentences about the map.",
+    "image": "https://github.com/you/your-repo/releases/download/v1/preview.png"
+}
+```
+
 ## How do I update my map or mod?
 
 Make a new release with the new files, then open a pull request that changes your entry: new `version`, new links, new sizes. Players who have the old version see UPDATE in the Workshop and only download the files that changed.
